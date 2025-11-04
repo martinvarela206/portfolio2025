@@ -1,0 +1,154 @@
+
+/* Glitch / static hover effect for images used in Home.jsx */
+.glitch {
+	position: relative;
+	display: inline-block;
+	border-radius: 0.5rem; /* matches Tailwind rounded-lg */
+	overflow: hidden;
+	cursor: pointer;
+	will-change: transform;
+}
+
+.glitch img {
+	display: block;
+	width: 320px;
+	height: auto;
+	border-radius: inherit;
+	transition: transform .25s ease, filter .25s ease;
+}
+
+.glitch::before,
+.glitch::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background-image: var(--img);
+	background-size: cover;
+	background-position: center;
+	opacity: 0;
+	pointer-events: none;
+}
+
+.glitch::before {
+	mix-blend-mode: screen;
+	transform: translate(0,0);
+	filter: hue-rotate(-10deg) contrast(1.2);
+}
+.glitch::after {
+	mix-blend-mode: multiply;
+	transform: translate(0,0);
+	filter: hue-rotate(10deg) contrast(1.2);
+}
+
+.glitch .noise {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	/* subtle dot pattern as noise - fast and CSS-only */
+	background-image: radial-gradient(circle, rgba(255,255,255,0.02) 1px, transparent 1px);
+	background-size: 3px 3px;
+	opacity: 0;
+	transition: opacity .2s;
+}
+
+.glitch:hover img {
+	transform: scale(1.02);
+	filter: contrast(1.15) saturate(1.05);
+}
+.glitch:hover::before,
+.glitch:hover::after {
+	opacity: 0.9;
+	animation: glitch-anim 0.8s steps(2) infinite;
+}
+.glitch:hover .noise {
+	opacity: 0.5;
+	animation: noise-flicker .15s steps(2) infinite;
+}
+
+@keyframes glitch-anim {
+	0% { transform: translate(0,0) skewX(0); clip-path: inset(0 0 66% 0); }
+	10% { transform: translate(-6px,-4px) skewX(-2deg); clip-path: inset(10% 0 50% 0); }
+	20% { transform: translate(6px,4px) skewX(2deg); clip-path: inset(20% 0 40% 0); }
+	30% { transform: translate(-3px,2px) skewX(-1deg); clip-path: inset(30% 0 30% 0); }
+	40% { transform: translate(3px,-2px) skewX(1deg); clip-path: inset(15% 0 45% 0); }
+	50% { transform: translate(-6px,4px) skewX(-2deg); clip-path: inset(25% 0 35% 0); }
+	60% { transform: translate(6px,-4px) skewX(2deg); clip-path: inset(5% 0 55% 0); }
+	70% { transform: translate(-2px,1px) skewX(-1deg); clip-path: inset(40% 0 20% 0); }
+	80% { transform: translate(2px,-1px) skewX(1deg); clip-path: inset(10% 0 50% 0); }
+	100% { transform: translate(0,0) skewX(0); clip-path: inset(0 0 66% 0); }
+}
+
+@keyframes noise-flicker {
+	0% { opacity: .4; transform: translateY(0); }
+	50% { opacity: .7; transform: translateY(-1px); }
+	100% { opacity: .4; transform: translateY(0); }
+}
+
+/* smaller screens: make image responsive */
+@media (max-width: 480px) {
+	.glitch img { width: 220px; }
+}
+
+/* --- Resume / Print styles --- */
+.resume {
+	max-width: 800px;
+	margin: 0 auto;
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	color: #111827;
+}
+.resume-header h1 { font-size: 1.6rem; }
+.section-title {
+	font-weight: 600;
+	margin-bottom: 0.25rem;
+}
+.resume p, .resume li, .resume .text-sm { font-size: 0.95rem; line-height: 1.4; }
+.resume .job .list-disc { margin-left: 1rem; }
+
+/* Prepare for print */
+@page {
+	size: A4;
+	margin: 20mm;
+}
+
+@media print {
+	/* hide UI elements that shouldn't be printed */
+	.no-print { display: none !important; }
+
+	/* Make background white and remove shadows */
+	body, .resume { background: #fff !important; box-shadow: none !important; }
+
+	/* Use more compact spacing on print */
+	.resume { max-width: auto; margin: 0; padding: 0; }
+	.resume-header { margin-bottom: 8px; }
+	.section-title { color: #000; }
+
+	/* Avoid breaking sections across pages */
+	.resume section { page-break-inside: avoid; }
+
+	/* Ensure links print as text (show url in parentheses) */
+	a::after { content: " (" attr(href) ")"; color: #000; }
+}
+
+/* MIT-style two-column layout for resume */
+.mit-layout .mit-body { gap: 1.25rem; }
+.mit-left { background: transparent; }
+.mit-right { background: transparent; }
+
+/* On print, make it two columns with left as sidebar */
+@media print {
+	.mit-body { display: flex; flex-direction: row; }
+	.mit-left { width: 30%; padding-right: 12px; }
+	.mit-right { width: 70%; }
+	/* Remove shadows and backgrounds */
+	.resume { box-shadow: none !important; background: #fff !important; padding: 0 !important; }
+	.mit-left, .mit-right { padding: 0 4mm; }
+}
+
+/* On screen, keep responsive stacking */
+@media (min-width: 768px) {
+	.mit-left { padding-right: 1rem; }
+	.mit-right { padding-left: 1rem; }
+}
+
+
+

@@ -1,0 +1,405 @@
+{
+    "resumen": "Soy estudiante avanzado de la Tecnicatura Universitaria en Programación Web. Cuento con experiencia reciente como desarrollador web en el ámbito público y como ayudante de 2da en Introducción al Desarrollo Web. Me interesa participar en proyectos relacionados al desarrollo de software, así como en proyectos dentro del contexto académico, que tenga impacto social y educativo.",
+    "experiencia_laboral": [
+        {
+            "puesto": "Ayudantía de 2da Categoría (Alumno) para Introducción al Desarrollo Web y LIA",
+            "empresa": "UNSJ - FCEFyN - Tecnicatura Universitaria en Programación Web",
+            "fecha": "Abril 2024 - Actualidad",
+            "descripcion": "Asistencia y consultas a la materia Introducción al Desarrollo Web y soporte en el área de TI del LIA (Resol. 145/2024 Cod. 3839/2). Extendida en 2025 (Resol. 406/2025 Cod. 3839/2)."
+        },
+        {
+            "puesto": "Programador Web con Laravel",
+            "empresa": "UNSJ - FCEFyN - LIA",
+            "fecha": "Septiembre 2024 - Actualidad",
+            "descripcion": "Desarrollo de Sistema de Inventario y Tickets para el LIA bajo la orientación de la cátedra Backend 1."
+        },
+        {
+            "puesto": "Pasantía como Programador Web Líder con Laravel y BBDD Oracle",
+            "empresa": "Gobierno de San Juan - Ministerio de Infraestructura, Agua y Energía - Departamento Cómputos de Hidráulica",
+            "fecha": "Diciembre 2024 - Mayo 2025",
+            "descripcion": "Participe como Líder de la migración del sitio web, desde PHP 4.8 a Laravel 11, estableciendo las bases del proyecto, pero discontinuando el mismo por razones académicas."
+        },
+        {
+            "puesto": "Junior Consultant Oracle ADF",
+            "empresa": "Cima Soluciones",
+            "fecha": "Junio 2011 - Agosto 2012",
+            "descripcion": "Consultor Oracle ADF."
+        },
+        {
+            "puesto": "Training Oracle ADF y WBI",
+            "empresa": "Cima Soluciones",
+            "fecha": "2011",
+            "descripcion": "Trainee en Oracle ADF y WBI."
+        }
+    ],
+    "experiencias_complementarias":[
+        {
+            "puesto": "FrontEnd Developer",
+            "institucion": "Turing Academy y CECI San Juan - Hackaton",
+            "fecha": "Marzo 2024",
+            "descripcion": "2° Lugar con el Proyecto Grupal."
+        },
+        {
+            "puesto": "Asistencia técnica en curso de desarrollo para PDA",
+            "institucion": "UNSJ - FCEFyN - Lic. en Ciencias de la Computación",
+            "fecha": "2007",
+            "descripcion": "Soporte técnico para curso de perfeccionamiento (Resolución N°53/07-CD-FCEFN)."
+        },
+        {
+            "puesto": "Alumno Tutor",
+            "institucion": "UNSJ - FCEFyN - Lic. en Ciencias de la Computación",
+            "fecha": "2009",
+            "descripcion": ""
+        },
+        {
+            "puesto": "Expositor de Proyecto de Investigación",
+            "institucion": "UNSJ - FCEFyN - Lic. en Ciencias de la Computación",
+            "fecha": "2008",
+            "descripcion": "Presentación en Workshop sobre servicios Web móviles .Net en proyectos de investigación."
+        },
+        {
+            "puesto": "Adscripto Técnico",
+            "institucion": "UNSJ - Instituto de Investigaciones Arqueológicas y Museo Prof. Mariano Gambier",
+            "fecha": "Junio 2005 - Marzo 2006",
+            "descripcion": "Soporte técnico para el mantenimiento de equipos"
+        },
+        {
+            "puesto": "Asistente de campo y voluntario",
+            "institucion": "UNSJ - FCEFN - Museo de Ciencias Naturales",
+            "fecha": "Septiembre 2003 - Octubre 2003",
+            "descripcion": "Soporte técnico para el mantenimiento de equipos y participación en expediciones paleontológicas"
+        },
+        {
+            "puesto": "Voluntario Técnico",
+            "institucion": "UNSJ - Instituto de Investigaciones Arqueológicas y Museo Prof. Mariano Gambier",
+            "fecha": "Mayo 2001",
+            "descripcion": "Rescate de Petroglifos del Km53 del camino a Calingasta"
+        },
+        {
+            "puesto": "Diseñador Gráfico",
+            "institucion": "Fundación Exedra - Taller de las Artes",
+            "fecha": "2000 - 2001",
+            "descripcion": "Diseño de volantes, afiches y cartelería en Corel Draw."
+        },
+        {
+            "puesto": "Diseñador Gráfico",
+            "institucion": "UNSJ - FFHA",
+            "fecha": "Abril 1999",
+            "descripcion": "Participación en el proyecto Diseño y Reconstrucción de la Recreación de la Gruta de la Difunta Correa."
+        }
+    ],
+    "experiencia_sin_reconocimiento":[
+        {
+            "puesto": "Profesor Particular",
+            "institucion": "Independiente",
+            "fecha": "2022-2023",
+            "descripcion": "Clases particulares en Algoritmos y Resolución de Problemas y Programación Procedural."
+        },
+        {
+            "puesto": "Operador Informático",
+            "institucion": "Profesional Ofimático Independiente",
+            "fecha": "2013 - 2020",
+            "descripcion": "Gestión y mantenimiento de documentos Office (Word, Excel, VBA) y diseño con Corel Draw."
+        },
+        {
+            "puesto": "Asesor Técnico Informático",
+            "institucion": "Profesional Técnico Independiente",
+            "fecha": "2013 - 2022",
+            "descripcion": "Asesoramiento informático y servicio técnico de PC con sistemas Windows."
+        },
+        {
+            "puesto": "Gestión de base de datos en Excel",
+            "institucion": "Profesional Ofimático Independiente",
+            "fecha": "2010 - 2011",
+            "descripcion": "Mantenimiento de base de datos en juicio municipal contra contribuyentes morosos."
+        },
+        {
+            "puesto": "Técnico en Informática y Redes",
+            "institucion": "Profesional Técnico Independiente",
+            "fecha": "2007 - 2012",
+            "descripcion": "Servicio técnico de PC y configuración de redes domésticas."
+        },
+        {
+            "puesto": "Administrador de Redes y Mantenimiento de PC",
+            "institucion": "Municipalidad de Santa Lucia, San Juan",
+            "fecha": "2008 - 2009",
+            "descripcion": "Redes ethernet y wifi, servidor Mikrotik, gestión de personal."
+        },
+        {
+            "puesto": "Encargado Técnico",
+            "institucion": "Ciber Capitan Nemo",
+            "fecha": "Junio 2005 - Marzo 2006",
+            "descripcion": "Soporte técnico para el mantenimiento de equipos y atención al público"
+        },
+        {
+            "puesto": "Encargado Técnico",
+            "institucion": "CiberStone",
+            "fecha": "Septiembre 2003 - Marzo 2005",
+            "descripcion": "Soporte técnico para el mantenimiento de equipos y atención al público"
+        }
+    ],
+    "educacion": [
+        {
+            "titulo": "Técnico Universitario en Desarrollo Web (+65% de la carrera aprobada) - 3er Año en curso",
+            "institucion": "UNSJ - Facultad de Ciencias Exactas, Físicas y Naturales",
+            "fecha": "2019 - Actualidad"
+        },
+        {
+            "titulo": "Prácticas Socio-educativas - Resolución en trámite",
+            "institucion": "UNSJ - FCEFN - LIA",
+            "fecha": "2025"
+        },
+        {
+            "titulo": "Metodologías Ágiles, Fundamentos y Aplicaciones, Nivel 1",
+            "institucion": "UNSJ - FCEFN - LIA",
+            "fecha": "2024"
+        },
+        {
+            "titulo": "Talleres de formación dictados en el LIA",
+            "institucion": "UNSJ - FCEFN - LIA",
+            "fecha": "2024"
+        },
+        {
+            "titulo": "Escuela de Inglés (1er año)",
+            "institucion": "Escuela Sabino Pignatari",
+            "fecha": "2024"
+        },
+        {
+            "titulo": "Reconocimiento en Economías del Conocimiento",
+            "institucion": "San Juan TEC",
+            "fecha": "2023"
+        },
+        {
+            "titulo": "Desarrollo Web (Javascript/Node.JS) y Habilidades Blandas",
+            "institucion": "Codo a Codo 4.0",
+            "fecha": "2023"
+        },
+        {
+            "titulo": "CSS Avanzado",
+            "institucion": "San Juan TEC",
+            "fecha": "2023"
+        },
+        {
+            "titulo": "Desarrollador Web con ReactJS",
+            "institucion": "Argentina Programa 4.0",
+            "fecha": "2023"
+        },
+        {
+            "titulo": "Desarrollador Java Inicial",
+            "institucion": "Argentina Programa 4.0",
+            "fecha": "2023"
+        },
+        {
+            "titulo": "Diseño UX-UI",
+            "institucion": "Codo a Codo 4.0",
+            "fecha": "2022"
+        },
+        {
+            "titulo": "Programación con Javascript",
+            "institucion": "Fundación Telefónica Movistar",
+            "fecha": "2022"
+        },
+        {
+            "titulo": "Diseño Web con HTML5+CSS",
+            "institucion": "Fundación Telefónica Movistar",
+            "fecha": "2022"
+        },
+        {
+            "titulo": "Introducción al Diseño de Videojuegos",
+            "institucion": "Fundación Telefónica Movistar",
+            "fecha": "2022"
+        },
+        {
+            "titulo": "Office Intermedio",
+            "institucion": "Fundación Telefónica Movistar",
+            "fecha": "2022"
+        },
+        {
+            "titulo": "Licenciatura en Ciencias de la Computación (incompleto)",
+            "institucion": "UNSJ - Facultad de Ciencias Exactas, Físicas y Naturales",
+            "fecha": "2003 - 2014"
+        },
+        {
+            "titulo": "Java Inicial",
+            "institucion": "Instituto ISRI",
+            "fecha": "2011"
+        },
+        {
+            "titulo": "Programación en PHP y MySQL",
+            "institucion": "Instituto ISRI",
+            "fecha": "2011"
+        },
+        {
+            "titulo": "Curso de Perfeccionamiento - Desarrollo de Aplicaciones para PDA Palm",
+            "institucion": "UNSJ - FCEFN",
+            "fecha": "2007"
+        },
+        {
+            "titulo": "Operador de PC & Internet",
+            "institucion": "CENIC",
+            "fecha": "1999"
+        }
+    ],
+    "conferencias":[
+        {
+            "titulo": "Start Code - Escalando de Adentro hacia Afuera",
+            "institucion": "CECI San Juan",
+            "fecha": "Febrero 2024"
+        },
+        {
+            "titulo": "XI Workshop de Investigadores en Ciencias de la Computación",
+            "institucion": "UNSJ - FCEFN",
+            "fecha": "Mayo 2009"
+        },
+        {
+            "titulo": "1er Congreso Nacional de Software Libre - San Juan 2008",
+            "institucion": "UNSJ - FCEFN",
+            "fecha": "Octubre 2008"
+        },
+        {
+            "titulo": "Introducción a .NET - Arquitectura de acceso a Web Services desde móviles heterogéneos",
+            "institucion": "UNSJ - FCEFN",
+            "fecha": "Junio 2008"
+        },
+        {
+            "titulo": "6to Congreso de Informática del Nuevo Cuyo 2007",
+            "institucion": "UNSJ - FCEFN",
+            "fecha": "Mayo 2007"
+        },
+        {
+            "titulo": "Segundas Jornadas Regionales sobre Conservación del Patrimonio Documental y Bibliográfico - Patrimonio Fotográfico",
+            "institucion": "Museo Enzo V. Manzini",
+            "fecha": "Octubre 2005"
+        },
+        {
+            "titulo": "Rodolfo Livingstone - Arquitecto de la Comunidad",
+            "institucion": "UNSJ - FAUD",
+            "fecha": "Mayo 2004"
+        },
+        {
+            "titulo": "Nuevos Lineamientos en Planes de Estudio de Informática",
+            "institucion": "UNSJ - FCEFN",
+            "fecha": "Mayo 1999"
+        },
+        {
+            "titulo": "Seminario Internacional en Tecnologías de Información",
+            "institucion": "UNSJ - FFHA",
+            "fecha": "Octrube 1997"
+        }
+    ],
+    "habilidades": [
+        {
+            "skill": "HTML5",
+            "lvl": "2"
+        },
+        {
+            "skill": "CSS3",
+            "lvl": "2"
+        },
+        {
+            "skill": "JavaScript",
+            "lvl": "2"
+        },
+        {
+            "skill": "PHP",
+            "lvl": "2"
+        },
+        {
+            "skill": "SQL",
+            "lvl": "2"
+        },
+        {
+            "skill": "Laravel 11",
+            "lvl": "2"
+        },
+        {
+            "skill": "Blade",
+            "lvl": "2"
+        },
+        {
+            "skill": "Tailwind",
+            "lvl": "2"
+        },
+        {
+            "skill": "Eloquent ORM",
+            "lvl": "1"
+        },
+        {
+            "skill": "Query Builder",
+            "lvl": "1"
+        },
+        {
+            "skill": "OCI8",
+            "lvl": "1"
+        },
+        {
+            "skill": "ASP.NET Web Api",
+            "lvl": "1"
+        },
+        {
+            "skill": "ASP.NET Minimal API",
+            "lvl": "1"
+        },
+        {
+            "skill": "ASP.NET MVC",
+            "lvl": "1"
+        },
+        {
+            "skill": "RegEx",
+            "lvl": "1"
+        },
+        {
+            "skill": "C#",
+            "lvl": "2"
+        },
+        {
+            "skill": "Corel Draw",
+            "lvl": "2"
+        },
+        {
+            "skill": "Figma",
+            "lvl": "2"
+        },
+        {
+            "skill": "SVG",
+            "lvl": "2"
+        },
+        {
+            "skill": "Docencia",
+            "lvl": "1"
+        },
+        {
+            "skill": "Scrum",
+            "lvl": "1"
+        },
+        {
+            "skill": "Bootstrap",
+            "lvl": "1"
+        },
+        {
+            "skill": "Node.js",
+            "lvl": "1"
+        },
+        {
+            "skill": "Express.js",
+            "lvl": "1"
+        },
+        {
+            "skill": "React",
+            "lvl": "1"
+        },
+        {
+            "skill": "C/C++",
+            "lvl": "1"
+        },
+        {
+            "skill": "Java",
+            "lvl": "1"
+        },
+        
+        {
+            "skill": "VBA",
+            "lvl": "1"
+        }
+    ]
+}
